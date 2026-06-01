@@ -15,22 +15,22 @@
 }
 body{font-family:var(--font);background:#f0f4ee;height:100vh;display:flex;flex-direction:column;overflow:hidden;user-select:none}
 #topbar{display:flex;align-items:center;justify-content:space-between;padding:7px 16px;background:#fff;border-bottom:1.5px solid #dce8d6;flex-shrink:0;gap:10px}
-#topbar h1{font-size:16px;color:var(--green);white-space:nowrap}
-#score-display{font-size:14px;color:#555;display:flex;gap:14px}
+#topbar h1{font-size:22px;color:var(--green);white-space:nowrap}
+#score-display{font-size:18px;color:#555;display:flex;gap:14px}
 .score-r{color:var(--green);font-weight:600}.score-f{color:#c0392b;font-weight:600}
 #progress-wrap{flex:1;max-width:180px;height:8px;background:#e0e0e0;border-radius:6px;overflow:hidden}
 #progress-bar{height:100%;background:var(--green);border-radius:6px;transition:width .4s;width:0%}
-#restart-btn{padding:5px 13px;border:none;border-radius:9px;background:var(--green);color:#fff;font-size:13px;font-family:var(--font);cursor:pointer;white-space:nowrap}
+#restart-btn{padding:6px 16px;border:none;border-radius:9px;background:var(--green);color:#fff;font-size:16px;font-family:var(--font);cursor:pointer;white-space:nowrap}
 #restart-btn:hover{background:var(--green-dark)}
 #card-row{display:flex;align-items:center;justify-content:center;gap:16px;padding:8px 16px;background:#fff;border-bottom:1.5px solid #dce8d6;flex-shrink:0}
-#card-counter{font-size:12px;color:#bbb;white-space:nowrap}
-#card{width:110px;height:128px;background:#fff;border-radius:var(--radius);box-shadow:0 4px 18px rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px;border:2px solid #e0e8d8;cursor:grab}
+#card-counter{font-size:16px;color:#bbb;white-space:nowrap}
+#card{width:140px;height:160px;background:#fff;border-radius:var(--radius);box-shadow:0 4px 18px rgba(0,0,0,.15);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:8px;border:2px solid #e0e8d8;cursor:grab}
 #card:active{cursor:grabbing}
 #card.dragging{opacity:.85;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:scale(1.06)}
-#card img{width:68px;height:68px;object-fit:contain;pointer-events:none}
-#card .clbl{font-size:13px;font-weight:600;color:#333;text-align:center;pointer-events:none;line-height:1.2}
-#card .cjahr{font-size:10px;color:#aaa;pointer-events:none;text-align:center}
-#card-hint{font-size:12px;color:#ccc;text-align:center;line-height:1.4}
+#card img{width:88px;height:88px;object-fit:contain;pointer-events:none}
+#card .clbl{font-size:17px;font-weight:600;color:#333;text-align:center;pointer-events:none;line-height:1.2}
+#card .cjahr{font-size:14px;color:#aaa;pointer-events:none;text-align:center}
+#card-hint{font-size:16px;color:#ccc;text-align:center;line-height:1.4}
 #zones{flex:1;display:flex;flex-direction:row;overflow:hidden}
 .zone{flex:1;display:flex;flex-direction:column;border-right:2px solid #e0e0e0;transition:filter .15s;overflow:hidden;min-width:0}
 .zone:last-child{border-right:none}
@@ -39,22 +39,22 @@ body{font-family:var(--font);background:#f0f4ee;height:100vh;display:flex;flex-d
 #zone-neu{background:var(--neu-light);border-top:5px solid var(--neu-border)}
 .zone.drag-over{filter:brightness(.93)}
 .zone-top{padding:8px 10px 5px;flex-shrink:0}
-.zone-title{font-size:15px;font-weight:700;pointer-events:none}
+.zone-title{font-size:20px;font-weight:700;pointer-events:none}
 #zone-sehr_alt .zone-title{color:var(--alt-col)}
 #zone-mittelalt .zone-title{color:var(--mid-col)}
 #zone-neu .zone-title{color:var(--neu-col)}
-.zone-sub{font-size:10px;opacity:.7;pointer-events:none;line-height:1.3;margin-top:2px}
+.zone-sub{font-size:14px;opacity:.7;pointer-events:none;line-height:1.3;margin-top:2px}
 #zone-sehr_alt .zone-sub{color:var(--alt-col)}
 #zone-mittelalt .zone-sub{color:var(--mid-col)}
 #zone-neu .zone-sub{color:var(--neu-col)}
 .zone-items{display:flex;flex-wrap:wrap;gap:5px;padding:5px 8px 8px;align-content:flex-start;overflow-y:auto;flex:1}
-.placed{width:62px;height:76px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:3px;animation:placeIn .25s cubic-bezier(.34,1.56,.64,1);border:2px solid;background:#fff;flex-shrink:0}
+.placed{width:72px;height:90px;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:3px;animation:placeIn .25s cubic-bezier(.34,1.56,.64,1);border:2px solid;background:#fff;flex-shrink:0}
 .placed.correct{border-color:#6abf5e;background:#e8f5e3}
 .placed.wrong{border-color:#e07070;background:#fdf0ee}
-.placed img{width:34px;height:34px;object-fit:contain}
-.placed .plbl{font-size:8.5px;color:#555;text-align:center;line-height:1.2;font-family:var(--font)}
-.placed .pjahr{font-size:7.5px;color:#888;font-family:var(--font);text-align:center}
-.placed .ptick{font-size:10px}
+.placed img{width:42px;height:42px;object-fit:contain}
+.placed .plbl{font-size:10px;color:#555;text-align:center;line-height:1.2;font-family:var(--font)}
+.placed .pjahr{font-size:9px;color:#888;font-family:var(--font);text-align:center}
+.placed .ptick{font-size:13px}
 @keyframes placeIn{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
 #feedback{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:80px;z-index:50;pointer-events:none;opacity:0}
 #feedback.show{animation:feedPop .7s forwards}
@@ -62,11 +62,11 @@ body{font-family:var(--font);background:#f0f4ee;height:100vh;display:flex;flex-d
 #win-overlay{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:200}
 #win-box{background:#fff;border-radius:20px;padding:32px 44px;text-align:center;max-width:380px;width:90%;animation:popIn .35s cubic-bezier(.34,1.56,.64,1)}
 @keyframes popIn{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
-#win-emoji{font-size:52px;margin-bottom:8px}
-#win-title{font-size:24px;font-weight:700;color:var(--green);margin-bottom:8px}
-#win-score-display{font-size:18px;margin-bottom:6px}
-#win-msg{font-size:14px;color:#888;margin-bottom:22px;line-height:1.5}
-#win-again{padding:11px 28px;border:none;border-radius:var(--radius);background:var(--green);color:#fff;font-size:16px;font-family:var(--font);cursor:pointer}
+#win-emoji{font-size:64px;margin-bottom:8px}
+#win-title{font-size:30px;font-weight:700;color:var(--green);margin-bottom:8px}
+#win-score-display{font-size:22px;margin-bottom:6px}
+#win-msg{font-size:16px;color:#888;margin-bottom:22px;line-height:1.5}
+#win-again{padding:13px 32px;border:none;border-radius:var(--radius);background:var(--green);color:#fff;font-size:19px;font-family:var(--font);cursor:pointer}
 #win-again:hover{background:var(--green-dark)}
 </style>
 </head>
@@ -128,6 +128,10 @@ body{font-family:var(--font);background:#f0f4ee;height:100vh;display:flex;flex-d
     <div id="win-title">Geschafft!</div>
     <div id="win-score-display"></div>
     <div id="win-msg"></div>
+    <div id="win-solution" style="display:none;margin:16px 0 6px;background:#eaf5e8;border:2px solid #6abf5e;border-radius:12px;padding:14px 20px">
+      <div style="font-size:13px;color:#1a6a18;margin-bottom:6px;font-weight:600">🏆 Lösungswort</div>
+      <div id="win-solution-word" style="font-size:42px;font-weight:700;letter-spacing:10px;color:#2d7a1f;text-align:center"></div>
+    </div>
     <button id="win-again">↺ Nochmal spielen</button>
   </div>
 </div>
@@ -180,7 +184,7 @@ function startGame(){
   current=0;right=0;wrong=0;
   ZONES.forEach(z=>{document.getElementById('items-'+z).innerHTML=''});
   updateScore();updateProgress();showCard();
-  document.getElementById('win-overlay').style.display='none';
+  document.getElementById('win-overlay').style.display='none';document.getElementById('win-solution').style.display='none';
 }
 function showCard(){
   if(current>=queue.length){setTimeout(showWin,400);return;}
@@ -238,6 +242,11 @@ function showWin(){
   document.getElementById('win-title').textContent=l[1];
   document.getElementById('win-score-display').innerHTML='<span style="color:var(--green);font-weight:600">✅ '+right+' richtig</span>&nbsp;&nbsp;<span style="color:#c0392b;font-weight:600">❌ '+wrong+' falsch</span>';
   document.getElementById('win-msg').textContent=pct===100?'Perfekte Runde – alle 20 richtig! '+l[2]:pct+'% richtig – '+l[2];
+  // Lösungswort TABLET anzeigen
+  const sol=document.getElementById('win-solution');
+  const solWord=document.getElementById('win-solution-word');
+  sol.style.display='block';
+  solWord.textContent='TABLET';
   document.getElementById('win-overlay').style.display='flex';
 }
 document.getElementById('restart-btn').addEventListener('click',startGame);
